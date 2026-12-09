@@ -15,7 +15,7 @@
 </head>
 <body>
   <h1>Muvii Privacy Policy</h1>
-  <p class="muted">Last updated: December 6, 2026</p>
+  <p class="muted">Last updated: December 9, 2026</p>
 
   <p>This policy explains what data the Muvii web browser app for Android and iOS ("Muvii", "we") collects, how it is used, and the choices you have.</p>
 
@@ -30,8 +30,23 @@
     <li><strong>Purchase information</strong>: if you buy Muvii Pro, we receive the purchase status (product, purchase time, subscription state) from Google Play or the App Store through our payment provider RevenueCat. We never receive your card or payment details.</li>
   </ul>
 
-  <h2>Subtitle search</h2>
-  <p>When you search for subtitles, the movie title or file name you search for is sent to our server and forwarded to subtitle providers (such as OpenSubtitles) to find results. These searches are not linked to your account.</p>
+  <h2>Subtitles</h2>
+  <ul>
+    <li><strong>Search</strong>: when you search for subtitles, the text you type (a movie title or file name) and your preferred subtitle languages are sent to our server, which looks up the movie on TMDB and searches subtitle providers (such as OpenSubtitles and SubSource). These searches are not linked to your account.</li>
+    <li><strong>Automatic movie detection</strong>: when Muvii finds subtitles for the page you are watching, the address (URL) and title of that page are sent to our server. Our server loads the page and sends information from it (such as its title and description) to DeepSeek, an AI service, to identify the movie or episode. If you are signed in to Muvii Pro, this request includes your account session so Pro features can be checked.</li>
+    <li><strong>Downloading subtitles</strong>: the subtitle file you choose is downloaded directly from your device from the provider that hosts it (OpenSubtitles, SubSource or SubDL), so that provider can see your IP address.</li>
+  </ul>
+
+  <h2>Muvii Pro voice models</h2>
+  <p>Offline reading voices for Muvii Pro are downloaded from our server and require you to be signed in with a Pro account. After download, the voice runs entirely on your device: subtitle text read aloud is not sent to us or anyone else.</p>
+
+  <h2>Browser features that contact other services</h2>
+  <p>Some features send data directly from your device to a service you choose. This data does not pass through our server:</p>
+  <ul>
+    <li><strong>Search suggestions</strong>: what you type in the address bar is sent to your selected search engine to show suggestions. This is not done in private tabs.</li>
+    <li><strong>Page translation</strong>: when you translate a page, its address is sent to the translation service you selected (Google Translate, Yandex Translate or Kagi Translate).</li>
+    <li><strong>Secure DNS (Android)</strong>: if you turn on DNS-over-HTTPS, the names of websites you visit are resolved by the provider you choose (such as Cloudflare, Google or Quad9). It is off by default.</li>
+  </ul>
 
   <h2>How we use data</h2>
   <ul>
@@ -41,7 +56,7 @@
   <p>We do not sell your data, do not use it for advertising, and Muvii contains no ads.</p>
 
   <h2>Sharing</h2>
-  <p>We do not share your personal data with third parties, except with service providers that process it on our behalf to run the service (Cloudflare for hosting, RevenueCat for purchases, Google for sign-in), or when required by law.</p>
+  <p>We do not share your personal data with third parties, except with service providers that process it on our behalf to run the service (Cloudflare for hosting, RevenueCat for purchases, Google for sign-in, DeepSeek and TMDB for identifying movies), or when required by law. Subtitle providers and the services described in &ldquo;Browser features that contact other services&rdquo; receive data directly from your device when you use those features.</p>
 
   <h2>Security and retention</h2>
   <p>All data is transmitted over encrypted connections (HTTPS). We keep your account and synced data until you delete it or ask us to delete your account.</p>
